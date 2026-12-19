@@ -16,6 +16,8 @@ const projects = [
     tags: ["Java", "CLI", "JSON", "persistência em arquivo"],
     link: "https://github.com/viniresemrosa/TaskManager",
     terminal: ['java Main add "Buy groceries"', "→ Task added successfully (ID: 1)", "java Main list done"],
+    ai: "Foi um projeto de estudo guiado: a IA me explicava conceitos novos e, junto comigo, pensamos neste projeto pequeno para fixar o que eu tinha estudado.",
+    decision: "Escrevi todo o código sozinho, incluindo o parser de JSON à mão.",
   },
   {
     title: "Biblioteca Musical",
