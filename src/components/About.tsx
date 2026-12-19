@@ -1,6 +1,6 @@
 const skills = {
   "Linguagens": ["Java", "JavaScript", "SQL"],
-  "Automação & IA": ["n8n Automation", "API Integration", "OpenAI API", "Data Processing"],
+  "Automação & IA": ["n8n Automation", "API Integration", "APIs de IA (LLMs)", "Data Processing"],
   "Ferramentas": ["Git", "GitHub", "Advanced Excel"],
 }
 
@@ -9,7 +9,7 @@ const experience = [
     role: "Backend AI Engineering Intern",
     company: "FlyRank AI",
     period: "Mar 2026 — Atual",
-    desc: "Programa de estágio focado em usar IA no trabalho do dia a dia com produtividade e responsabilidade. Aplico o que aprendo em tarefas reais, como a triagem de vagas com a OpenAI API, e documento cada etapa como case study.",
+    desc: "Programa de estágio focado em usar IA no trabalho do dia a dia com produtividade e responsabilidade. Aplico o que aprendo em tarefas reais, como a triagem de vagas com IA, e documento cada etapa como case study.",
   },
   {
     role: "Assistente de Pesquisa",

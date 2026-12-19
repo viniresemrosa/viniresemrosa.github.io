@@ -34,8 +34,8 @@ const projects = [
   {
     title: "Em construção: Triagem de vagas com IA",
     description:
-      "Classificador em Java + OpenAI API que lê vagas do LinkedIn e compara cada uma com os meus critérios, devolvendo JSON estruturado. Publicação prevista para janeiro de 2027.",
-    tags: ["Java", "OpenAI API"],
+      "Classificador em Java com IA (LLMs) que lê vagas do LinkedIn e compara cada uma com os meus critérios, devolvendo JSON estruturado. Publicação prevista para janeiro de 2027.",
+    tags: ["Java", "IA / LLMs"],
   },
 ]
 
