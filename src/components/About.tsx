@@ -56,11 +56,12 @@ export default function About() {
                 administração para a área de tecnologia.
               </p>
               <p className="font-['Inter'] text-base text-[#888880] leading-loose">
-                Hoje foco em Backend AI Engineering, Java e automação de processos com n8n,
-                desenvolvendo workflows de integração de APIs e soluções baseadas em IA.
+                Estou aprendendo a programar construindo projetos em Java e uso IA como
+                ferramenta de apoio: ela acelera o trabalho, mas eu preciso entender o que o
+                código faz. Faço estágio em Backend AI Engineering na FlyRank AI.
               </p>
               <p className="font-['Inter'] text-base text-[#888880] leading-loose">
-                Sei o quanto tarefa repetitiva custa, e é isso que quero automatizar.
+                Cada projeto aqui é documentado: o problema, o que fiz e o que saiu disso, deixando claro o que a IA fez e o que decidi eu.
               </p>
             </div>
 

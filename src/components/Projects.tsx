@@ -58,7 +58,7 @@ export default function Projects() {
     <section className="min-h-screen pt-28 pb-20 px-6">
       <div className="max-w-5xl mx-auto">
         <p className="mb-4 font-['Inter'] text-sm text-[#888880]">
-          Vinicius Rosa — estudante de Computação construindo backend em Java com APIs e IA para automatizar trabalho manual.
+          Vinicius Rosa — estudante de Ciência da Computação que aprende a programar construindo com IA, e registra o que a IA fez e o que decidi eu.
         </p>
         {/* Header */}
         <div className="mb-16 border-b border-[#2a2a2a] pb-10">
@@ -69,7 +69,7 @@ export default function Projects() {
             Projetos
           </h1>
           <p className="mt-4 text-[#888880] font-['Inter'] text-base max-w-lg">
-            Backend em Java, do console até APIs externas. Cada projeto treina uma peça do que eu quero construir: integrações e automações com IA.
+            Backend em Java, do console até APIs externas. Aprendo construindo: cada projeto é um case com o problema, o que eu fiz e o que saiu disso.
           </p>
         </div>
 
