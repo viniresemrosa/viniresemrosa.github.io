@@ -26,6 +26,8 @@ const projects = [
     tags: ["Java", "POO", "leitura e escrita de arquivos", "tratamento de exceções"],
     link: "https://github.com/viniresemrosa/Musica",
     terminal: ["Bohemian Rhapsody;Queen;A Night at the Opera;355;Rock"],
+    ai: "Estudei os conceitos com apoio da IA e os apliquei neste projeto pequeno, no mesmo formato de estudo guiado do Task Tracker.",
+    decision: "Fixar os fundamentos de Java (POO, arquivos e exceções) antes de avançar para integrações com APIs externas.",
   },
   {
     title: "Game Score Board",
