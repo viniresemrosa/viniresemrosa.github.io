@@ -26,7 +26,7 @@ const projects = [
     tags: ["Java", "POO", "leitura e escrita de arquivos", "tratamento de exceções"],
     link: "https://github.com/viniresemrosa/Musica",
     terminal: ["Bohemian Rhapsody;Queen;A Night at the Opera;355;Rock"],
-    ai: "Estudei os conceitos com apoio da IA e os apliquei neste projeto pequeno, no mesmo formato de estudo guiado do Task Tracker.",
+    ai: "Aprendi os conceitos junto com a IA e os apliquei neste projeto pequeno, dentro do meu roadmap de Backend AI Engineering.",
     decision: "Fixar os fundamentos de Java (POO, arquivos e exceções) antes de avançar para integrações com APIs externas.",
   },
   {
@@ -36,6 +36,8 @@ const projects = [
     tags: ["Java", "Collections", "Streams", "Comparator"],
     link: "https://github.com/viniresemrosa/Game-Score-Board",
     terminal: ["1º - Banana - média: 16.7", "2º - Ana - média: 15.0", "3º - Bacana - média: 13.3"],
+    ai: "Aprendi junto com a IA, na Fase 1 do meu roadmap de Backend AI Engineering em Java: POO, Collections (Map, List e Set) e Streams, do zero.",
+    decision: "Montei o roadmap e escolhi aplicar cada conceito novo num projeto pequeno logo depois de estudá-lo.",
   },
   {
     title: "Em construção: Triagem de vagas com IA",
