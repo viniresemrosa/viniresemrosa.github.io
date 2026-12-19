@@ -1,8 +1,9 @@
 {
-  "title": "viniresemrosa",
-  "description": "Showcases a simple portfolio with projects, about me, and contact pages designed to attract recruiters and facilitate professional connections.",
+  "title": "Vinicius Alves Resem da Rosa | Backend AI Engineering",
+  "description": "Portfólio de Vinicius Resem da Rosa, estudante de Ciência da Computação e estagiário em Backend AI Engineering. Projetos em Java, OpenAI API e automação com n8n.",
+  "language": "pt-BR",
   "robots": {
-    "index": false
+    "index": true
   },
   "accessibility": {
     "addBypassLinks": false,
