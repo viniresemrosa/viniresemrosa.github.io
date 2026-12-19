@@ -1,13 +1,33 @@
 import { useState } from "react"
 
+const FORMSPREE_ENDPOINT = "https://formspree.io/f/xaejdgpv"
+
 export default function Contact() {
   const [form, setForm] = useState({ name: "", email: "", message: "" })
   const [sent, setSent] = useState(false)
+  const [submitting, setSubmitting] = useState(false)
+  const [error, setError] = useState("")
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault()
-    // Em produção, integrar com serviço de e-mail (ex: Resend, EmailJS)
-    setSent(true)
+    setSubmitting(true)
+    setError("")
+    try {
+      const response = await fetch(FORMSPREE_ENDPOINT, {
+        method: "POST",
+        headers: { Accept: "application/json", "Content-Type": "application/json" },
+        body: JSON.stringify(form),
+      })
+      if (response.ok) {
+        setSent(true)
+      } else {
+        setError("Não foi possível enviar agora. Tente de novo ou escreva para viniresemrosa@gmail.com.")
+      }
+    } catch {
+      setError("Sem conexão com o servidor. Tente de novo ou escreva para viniresemrosa@gmail.com.")
+    } finally {
+      setSubmitting(false)
+    }
   }
 
   return (
@@ -86,11 +106,18 @@ export default function Contact() {
                   />
                 </div>
 
+                {error && (
+                  <p role="alert" className="font-['Inter'] text-sm text-red-400">
+                    {error}
+                  </p>
+                )}
+
                 <button
                   type="submit"
-                  className="w-full bg-[#c8ff00] text-[#0a0a0a] font-['Inter'] font-semibold text-sm py-4 rounded-sm hover:bg-[#d4ff33] transition-colors duration-200 tracking-wide"
+                  disabled={submitting}
+                  className="w-full disabled:opacity-60 disabled:cursor-not-allowed bg-[#c8ff00] text-[#0a0a0a] font-['Inter'] font-semibold text-sm py-4 rounded-sm hover:bg-[#d4ff33] transition-colors duration-200 tracking-wide"
                 >
-                  Enviar mensagem
+                  {submitting ? "Enviando..." : "Enviar mensagem"}
                 </button>
               </form>
             )}
