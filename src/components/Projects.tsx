@@ -6,6 +6,8 @@ const projects = [
     tags: ["Java", "API REST", "OAuth 2.0", "HttpClient", "Gson", "JSON"],
     link: "https://github.com/viniresemrosa/SpotifyGenero",
     terminal: ["Cole o link da playlist:", "Autorizado. Buscando músicas...", "Artista → gênero"],
+    ai: "Sugeriu buscar o gênero de cada artista pela API do Spotify, mas a API deixou de fornecer a maioria dos gêneros. Também me ajudou a montar o servidor local que recebe o retorno do OAuth.",
+    decision: "A ideia do projeto, e parar de depender do gênero do Spotify quando vi que os dados vinham vazios.",
   },
   {
     title: "Task Tracker CLI",
@@ -89,6 +91,19 @@ export default function Projects() {
               <p className="font-['Inter'] text-sm text-[#888880] leading-relaxed mb-6">
                 {project.description}
               </p>
+
+              {project.ai && (
+                <dl className="mb-6 space-y-3 border-l border-[#c8ff00]/40 pl-4 font-['Inter'] text-sm leading-relaxed">
+                  <div>
+                    <dt className="text-xs font-medium tracking-[0.15em] text-[#c8ff00] uppercase">Com IA</dt>
+                    <dd className="text-[#888880]">{project.ai}</dd>
+                  </div>
+                  <div>
+                    <dt className="text-xs font-medium tracking-[0.15em] text-[#c8ff00] uppercase">Decisão minha</dt>
+                    <dd className="text-[#888880]">{project.decision}</dd>
+                  </div>
+                </dl>
+              )}
 
               <div className="flex flex-wrap gap-2">
                 {project.tags.map((tag) => (
