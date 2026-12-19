@@ -39,12 +39,6 @@ const projects = [
     ai: "Aprendi junto com a IA, na Fase 1 do meu roadmap de Backend AI Engineering em Java: POO, Collections (Map, List e Set) e Streams, do zero.",
     decision: "Montei o roadmap e escolhi aplicar cada conceito novo num projeto pequeno logo depois de estudá-lo.",
   },
-  {
-    title: "Em construção: Triagem de vagas com IA",
-    description:
-      "Classificador em Java com IA (LLMs) que lê vagas do LinkedIn e compara cada uma com os meus critérios, devolvendo JSON estruturado. Publicação prevista para janeiro de 2027.",
-    tags: ["Java", "IA / LLMs"],
-  },
 ]
 
 function Terminal({ lines }: { lines: string[] }) {
