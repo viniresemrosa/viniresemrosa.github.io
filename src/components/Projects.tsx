@@ -1,13 +1,20 @@
 const projects = [
   {
-    title: "Spotify Playlist Explorer",
+    title: "Bardfy 4 u",
     description:
-      "App em Java que faz login no Spotify com OAuth 2.0, lê as músicas de uma playlist e descobre o gênero de cada artista pela API oficial.",
-    tags: ["Java", "API REST", "OAuth 2.0", "HttpClient", "Gson", "JSON"],
+      "Evolução do meu Spotify Playlist Explorer. Programa em Java com site local que lê playlists misturadas, classifica cada música por gênero e vibe com a API do Claude e cria uma playlist para cada gênero e cada vibe.",
+    tags: ["Java", "Claude API", "Spotify API", "OAuth 2.0", "React", "cache local", "testes offline"],
     link: "https://github.com/viniresemrosa/SpotifyGenero",
-    terminal: ["Cole o link da playlist:", "Autorizado. Buscando músicas...", "Artista → gênero"],
-    ai: "Sugeriu buscar o gênero de cada artista pela API do Spotify, mas a API deixou de fornecer a maioria dos gêneros. Também me ajudou a montar o servidor local que recebe o retorno do OAuth.",
-    decision: "A ideia do projeto, e parar de depender do gênero do Spotify quando vi que os dados vinham vazios.",
+    terminal: [
+      'java -cp ".;lib/gson-2.14.0.jar" ServidorWeb',
+      "Login feito.",
+      "Bardfy 4 u rodando em http://127.0.0.1:8765/ (só neste computador).",
+    ],
+    ai: "Nesta evolução o Claude foi meu parceiro de código: escreveu boa parte do servidor local, da criação de playlists e da interface em React, e a meu pedido propôs o ReccoBeats como fonte de medidas de áudio para apoiar a vibe.",
+    decision:
+      "A primeira versão (login OAuth e leitura da playlist) eu escrevi sozinho. Na evolução, defini o problema e as regras: gêneros sem lista fixa, o programa só adiciona músicas, nunca cria playlist com nome repetido e só escreve no Spotify depois que eu confirmo uma prévia. Testei cada etapa na minha conta e fui pedindo ajustes na interface.",
+    result:
+      "Na primeira rodada classificou 328 músicas de 12 playlists, e só 15 ficaram sem gênero definido. Próximos passos: refinar o critério da vibe, que ficou concentrado em \"Animada\", e unificar gêneros parecidos como Eletrônica e EDM.",
   },
   {
     title: "Task Tracker CLI",
@@ -102,6 +109,12 @@ export default function Projects() {
                     <dt className="text-xs font-medium tracking-[0.15em] text-[#c8ff00] uppercase">Decisão minha</dt>
                     <dd className="text-[#888880]">{project.decision}</dd>
                   </div>
+                  {project.result && (
+                    <div>
+                      <dt className="text-xs font-medium tracking-[0.15em] text-[#c8ff00] uppercase">Resultado</dt>
+                      <dd className="text-[#888880]">{project.result}</dd>
+                    </div>
+                  )}
                 </dl>
               )}
 
