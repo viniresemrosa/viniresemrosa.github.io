@@ -119,7 +119,7 @@ export default function Projects() {
         <div className="mb-16 border-b border-[#2a2a2a] pb-10">
           <p className="text-[#c8ff00] text-xs font-['Inter'] font-medium tracking-[0.2em] uppercase mb-4">{t({ pt: "Portfólio", en: "Portfolio" })}</p>
           <h1 className="font-['DM_Serif_Display'] text-5xl md:text-6xl text-[#f0ede6] leading-tight">{t({ pt: "Meus projetos", en: "My projects" })}</h1>
-          <p className="mt-4 text-[#888880] font-['Inter'] text-base max-w-lg">{t({ pt: "Faço backend em Java, desde programas de console até os que usam APIs externas. Aprendo bastante construindo, e em cada projeto conto qual era o problema, o que eu fiz e no que deu.", en: "I do backend in Java, from console programs to ones that use external APIs. I learn a lot by building, and for each project I explain the problem, what I did and how it turned out." })}</p>
+          <p className="mt-4 text-[#888880] font-['Inter'] text-base max-w-lg">{t({ pt: "Backend em Java, desde programas de console até os que usam APIs externas. Em cada projeto, mostro o que a IA fez e o que eu decidi.", en: "Backend in Java, from console programs to ones that use external APIs. For each project, I show what AI did and what I decided." })}</p>
         </div>
 
         {/* Projects grid */}
