@@ -10,27 +10,32 @@ Cada projeto do site é um caso com três respostas: **qual era o problema, o qu
 
 ## 2. Adicione o card
 
-Copie um card existente em `Projects.tsx` e troque os campos:
+O site existe em português e em inglês. Por isso, cada texto tem duas versões, `pt` e `en`, lado a lado. Copie um card existente em `Projects.tsx` e troque os campos:
 
 ```ts
 {
   title: "Nome do projeto",
-  description: "Problema e o que o programa faz, em 2 ou 3 frases.",
-  tags: ["Java", "API"],
+  description: {
+    pt: "Problema e o que o programa faz, em 2 ou 3 frases.",
+    en: "The problem and what the program does, in 2 or 3 sentences.",
+  },
+  tags: ["Java", { pt: "testes offline", en: "offline tests" }],
   link: "https://github.com/viniresemrosa/NomeDoRepositorio",
   terminal: ["linha 1 que o programa realmente mostra", "linha 2"],
-  ai: "O que a IA fez neste projeto.",
-  decision: "O que eu decidi ou escrevi sozinho.",
-  result: "O que saiu disso e o que ainda vou melhorar.",
+  ai: { pt: "O que a IA fez neste projeto.", en: "What the AI did in this project." },
+  decision: { pt: "O que eu decidi ou escrevi sozinho.", en: "What I decided or wrote on my own." },
+  result: { pt: "O que saiu disso e o que ainda vou melhorar.", en: "What came of it and what I will improve." },
 }
 ```
 
-O campo `terminal` é opcional e deve usar só texto que o programa realmente imprime. O campo `result` também é opcional.
+O campo `terminal` é opcional e deve usar só texto que o programa realmente imprime. O campo `result` também é opcional. Em `tags`, use texto simples quando a palavra é igual nas duas línguas.
+
+Para abrir o site direto em uma língua, use `?lang=pt` ou `?lang=en` no fim do endereço.
 
 ## 3. Confira antes de enviar
 
 1. Rode `npx vite build` e veja se termina sem erro.
-2. Abra o site no computador e no celular (sem rolagem lateral) e leia o card inteiro.
+2. Abra o site no computador e no celular (sem rolagem lateral) e leia o card inteiro, nas duas línguas (botão PT / EN no topo).
 3. Confira que o repositório do `link` está público e tem um README que explica o projeto.
 
 ## 4. Envie

@@ -3,10 +3,12 @@ import Nav from "./components/Nav"
 import Projects from "./components/Projects"
 import About from "./components/About"
 import Contact from "./components/Contact"
+import { useLang } from "./i18n"
 
 type Page = "projetos" | "sobre" | "contato"
 
 export default function App() {
+  const { t } = useLang()
   const [page, setPage] = useState<Page>("projetos")
 
   return (
@@ -22,9 +24,7 @@ export default function App() {
           <p className="font-['Inter'] text-xs text-[#888880]">
             © 2026 Vinicius Alves Resem da Rosa — Backend AI Engineering
           </p>
-          <p className="font-['Inter'] text-xs text-[#888880]">
-            Porto Alegre, RS — Brasil
-          </p>
+          <p className="font-['Inter'] text-xs text-[#888880]">{t({ pt: "Porto Alegre, RS — Brasil", en: "Porto Alegre, RS — Brazil" })}</p>
         </div>
       </footer>
     </div>
