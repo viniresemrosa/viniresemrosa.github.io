@@ -114,12 +114,12 @@ export default function Projects() {
   return (
     <section className="min-h-screen pt-28 pb-20 px-6">
       <div className="max-w-5xl mx-auto">
-        <p className="mb-4 font-['Inter'] text-sm text-[#888880]">{t({ pt: "Vinicius Rosa — estudante de Ciência da Computação que aprende a programar construindo com IA, e registra o que a IA fez e o que decidi eu.", en: "Vinicius Rosa — a Computer Science student who learns to code by building with AI, and records what the AI did and what I decided." })}</p>
+        <p className="mb-4 font-['Inter'] text-sm text-[#888880]">{t({ pt: "Vinicius Rosa, estudante de Ciência da Computação e estagiário em Backend AI Engineering na FlyRank AI.", en: "Vinicius Rosa, Computer Science student and Backend AI Engineering intern at FlyRank AI." })}</p>
         {/* Header */}
         <div className="mb-16 border-b border-[#2a2a2a] pb-10">
           <p className="text-[#c8ff00] text-xs font-['Inter'] font-medium tracking-[0.2em] uppercase mb-4">{t({ pt: "Portfólio", en: "Portfolio" })}</p>
-          <h1 className="font-['DM_Serif_Display'] text-5xl md:text-6xl text-[#f0ede6] leading-tight">{t({ pt: "Projetos", en: "Projects" })}</h1>
-          <p className="mt-4 text-[#888880] font-['Inter'] text-base max-w-lg">{t({ pt: "Backend em Java, do console até APIs externas. Aprendo construindo: cada projeto é um case com o problema, o que eu fiz e o que saiu disso.", en: "Backend in Java, from the console to external APIs. I learn by building: each project is a case study with the problem, what I did and what came of it." })}</p>
+          <h1 className="font-['DM_Serif_Display'] text-5xl md:text-6xl text-[#f0ede6] leading-tight">{t({ pt: "Meus projetos", en: "My projects" })}</h1>
+          <p className="mt-4 text-[#888880] font-['Inter'] text-base max-w-lg">{t({ pt: "Faço backend em Java, desde programas de console até os que usam APIs externas. Aprendo bastante construindo, e em cada projeto conto qual era o problema, o que eu fiz e no que deu.", en: "I do backend in Java, from console programs to ones that use external APIs. I learn a lot by building, and for each project I explain the problem, what I did and how it turned out." })}</p>
         </div>
 
         {/* Projects grid */}
